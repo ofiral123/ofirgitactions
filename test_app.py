@@ -1,9 +1,8 @@
-from app import count_words, count_characters, count_unique_words
+from app import count_characters, count_unique_words, count_words
 
 
 def test_count_words():
     assert count_words("Hello World") == 2
-
 
 def test_count_characters():
     assert count_characters("Hello") == 5
