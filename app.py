@@ -16,9 +16,9 @@ def count_unique_words(text):
 def main():
     text = input("Enter text: ")
 
-    rich.print("Words:", count_words(text))
-    rich.print("Characters:", count_characters(text))
-    rich.print("Unique words:", count_unique_words(text))
+    rich.print("[bold green]Words:[/bold green]", count_words(text))
+    rich.print("[bold cyan]Characters:[/bold cyan]", count_characters(text))
+    rich.print("[bold yellow]Unique words:[/bold yellow]", count_unique_words(text))
 
 
 if __name__ == "__main__":
