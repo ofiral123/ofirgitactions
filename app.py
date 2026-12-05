@@ -16,13 +16,12 @@ def count_unique_words(text):
 def most_common_word(text):
     d={}
     max_common=0
-    most_common=None
     text=text.lower()
     for word in text.split():
         d[word]=d.get(word,0)+1
         max_common =max(d[word], max_common)
-    for k in d:
-        if d[k]==max_common:
+    for k, v in d.items():
+        if v == max_common:
             return k
 
     return None
